@@ -1115,7 +1115,7 @@ They can be added later if required.
 
 # 👨‍💻 Author
 
-## Ariyan Pujari
+## Saravanan S
 
 Employee Leave Attendance Management System built using:
 
